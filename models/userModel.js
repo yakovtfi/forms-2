@@ -9,4 +9,4 @@ const userSchema = new mongoose.Schema({
     termsAccepted: Boolean,
     createdAt: Date
 })
-export const User = mongoose.model("user",userSchema)
+export const User = mongoose.model("users",userSchema)
